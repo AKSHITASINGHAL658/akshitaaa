@@ -1,0 +1,29 @@
+STANDARD OPERATING PROCEDURE (SOP) & SUPPLIER AGREEMENT SNIPPET
+
+Product SKU: Sprite500
+Distribution Hub: Mumbai Region
+Standard Logistics Lead Time: 5 business days
+Regional Environmental Vulnerability: Moderate risk of seasonal disruption
+
+1. LOGISTICS & DISTRIBUTION CONTRACT
+
+The contracted logistics provider (LSP) for Sprite500 to the Mumbai Distribution Hub shall adhere to a strict 5-business-day lead time from order confirmation to delivery at the Mumbai Distribution Hub receiving dock. This includes all transit, customs clearance (if applicable), and staging processes. The LSP is responsible for maintaining all relevant transport licenses, insurance, and compliance with local road safety regulations. Daily shipment tracking and real-time status updates are mandatory, with proactive communication initiated immediately upon any anticipated deviation from the agreed schedule.
+
+During periods of declared regional temperature peaks (exceeding 35°C for more than 48 hours) or extreme weather alerts issued by the Indian Meteorological Department (IMD) impacting the Mumbai region, the LSP is mandated to increase logistics buffers. This includes, but is not limited to, extending transit time allowances by 24-48 hours (upon mutual agreement), increasing dedicated fleet availability for expedited recovery, and implementing enhanced thermal protection measures for cargo. Such measures may involve additional insulation for vehicles, pre-cooling of cargo compartments, or utilization of temperature-controlled trucks at no additional charge, to safeguard product quality and maintain delivery schedule integrity. Any additional costs incurred due to mandatory buffer increases under these defined conditions shall be borne by the LSP unless otherwise agreed upon in writing for specific, extraordinary circumstances.
+
+2. REGIONAL RISK FACTOR
+
+The Mumbai Region experiences distinct seasonal climate profiles that directly impact the fulfillment capacity for Sprite500. The Monsoon season (typically June to September) presents the primary risk, characterized by heavy rainfall, localized flooding, and high humidity. These conditions routinely lead to significant road congestion, infrastructure damage, and potential port operational slowdowns, thereby extending transit times beyond the standard 5 business days and increasing the risk of delivery delays for inbound Sprite500 shipments. Furthermore, localized disruptions such as civic unrest or infrastructure projects can exacerbate these challenges, creating bottlenecks in last-mile delivery.
+
+Concurrently, the intense summer months (April to June) drive peak consumer demand for beverages like Sprite500. While demand surges, high ambient temperatures (regularly exceeding 35°C) pose a risk to product quality if storage and transport conditions are not rigorously managed. Elevated temperatures can potentially impact product shelf life and increase spoilage rates during transit or within local distribution networks if adequate thermal protection is not applied. These seasonal fluctuations necessitate proactive inventory management, dynamic logistics planning, and stringent adherence to temperature control protocols to mitigate supply chain disruptions and ensure product availability and quality.
+
+3. CONTINGENCY STRATEGY
+
+In the event that safety stock levels for Sprite500 at the Mumbai Distribution Hub drop to or below 72 hours of projected average daily sales (based on a 30-day rolling average), an emergency procurement action will be initiated. This trigger mandates immediate notification to the Regional Supply Chain Manager and the activation of pre-approved secondary suppliers or an expedited order with the primary supplier.
+
+The Emergency Procurement Action Plan includes:
+a. Confirmation of safety stock trigger by the Inventory Management team.
+b. Immediate communication with primary and secondary suppliers to assess fastest delivery options.
+c. Authorization of premium freight options (e.g., dedicated express transport, direct truck delivery outside standard routes, or air freight if financially viable for critical volumes) to replenish stock within 24-48 hours.
+d. The Supply Chain Manager (Mumbai Region) is authorized to approve emergency procurement requests up to 150% of the standard replenishment order quantity without requiring additional regional executive sign-off, provided the projected stock-out risk remains high and the action is documented within 2 hours of approval.
+e. A post-mortem analysis of the stock depletion event will be conducted within 3 business days by the Supply Chain Operations team to identify root causes, evaluate the effectiveness of the contingency, and implement corrective actions to prevent recurrence.

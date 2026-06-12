@@ -1,0 +1,40 @@
+Standard Operating Procedure (SOP) & Supplier Agreement Snippet
+
+Product SKU: ThumsUp500
+Distribution Hub: Chennai Region
+Standard Logistics Lead Time: 4 business days
+Regional Environmental Vulnerability: High risk of seasonal disruption
+
+---
+
+1. LOGISTICS & DISTRIBUTION CONTRACT: PRIMARY SUPPLIER GUIDELINES
+
+1.1. Service Level Agreement (SLA) for Distribution
+The Supplier ("Logistics Partner") shall adhere strictly to a standard logistics lead time of 4 business days for all shipments of ThumsUp500 into the Chennai Region Distribution Hub. Deliveries must be scheduled and executed between 06:00 AM and 04:00 PM IST to avoid peak ground thermal radiation periods. The Logistics Partner is contractually responsible for deploying strictly temperature-controlled or heavily insulated freight units to shield the inventory from extreme coastal heat and humidity.
+
+1.2. Regional Environmental Response Mandate
+In instances where the Indian Meteorological Department (IMD) issues advisories for Chennai Region forecasting temperature peaks exceeding 40°C, or coastal cyclone warnings, the Logistics Partner is contractually obligated to implement extreme logistics buffers. This includes expanding transit timelines by 48 hours to account for mandated driver cooling cycles, safety stops, and infrastructure processing slowdowns. Any deviation from the standard lead time under these conditions must be logged and communicated immediately to the Chennai Hub Operations Manager.
+
+---
+
+2. REGIONAL RISK FACTOR: IMPACT ON FULFILLMENT CAPACITY
+
+The Chennai Region presents intense seasonal environmental vulnerabilities that directly challenge fulfillment capacity for ThumsUp500.
+
+2.1. Northeast Monsoon & Cyclonic Activity (October - December): The Chennai distribution network faces a high systemic risk of seasonal disruption during the monsoon. Severe waterlogging along low-lying port access roads and state highways frequently halts bulk freight operations entirely. Last-mile and regional deliveries can face extensive delays spanning multiple days due to regional infrastructure flooding.
+
+2.2. Hyper-Extreme Summer Thermal Spikes (May - June): Intense coastal heatwaves create an instantaneous, massive surge in consumer demand for ThumsUp500. Simultaneously, ambient temperatures breaching critical thresholds severely test vehicle cooling systems and extend warehouse loading turnarounds, compressing effective operational capacity exactly when demand peaks.
+
+---
+
+3. CONTINGENCY STRATEGY: EMERGENCY PROCUREMENT PROTOCOL
+
+3.1. Critical Safety Stock Threshold Definition
+The safety stock for ThumsUp500 at the Chennai Region Distribution Hub is defined as 14 calendar days of coverage. A critical safety stock level is reached when available inventory drops below 5 days of projected demand. This status initiates an automated emergency operational lockdown.
+
+3.2. Emergency Procurement Action Rule
+Upon activation of the critical safety stock threshold for ThumsUp500, the following actions will be executed:
+
+a. Inland Depot Stock Diversion: Logistics will immediately execute a regional stock transfer, diverting ready-to-ship assets from inland container depots directly via dedicated hot-shot courier services.
+b. Freight Optimization: Logistics will bypass standard volume discount tiers and run smaller, highly agile vehicles to circumvent primary highway bottlenecks.
+c. Alternative Supplier Engagement: Emergency orders will be split 50/50 with neighboring state distribution points to secure multiple incoming routes simultaneously.

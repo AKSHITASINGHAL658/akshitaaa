@@ -1,0 +1,39 @@
+Standard Operating Procedure (SOP) & Supplier Agreement Snippet
+
+Product SKU: ThumsUp500
+Distribution Hub: Hyderabad Region
+Standard Logistics Lead Time: 2 business days
+Regional Environmental Vulnerability: Low risk of seasonal disruption
+
+---
+
+1. LOGISTICS & DISTRIBUTION CONTRACT: PRIMARY SUPPLIER GUIDELINES
+
+1.1. Service Level Agreement (SLA) for Distribution
+The Supplier ("Logistics Partner") shall adhere strictly to an agile standard logistics lead time of 2 business days for all shipments of ThumsUp500 into the Hyderabad inland hub. Deliveries must clear processing between 07:00 AM and 04:00 PM IST. The Logistics Partner must ensure cargo units are structurally sound and insulated against rapid heat absorption during long highway hauls.
+
+1.2. Regional Environmental Response Mandate
+In instances where dry heatwave conditions exceed 42°C in the region, the Logistics Partner is contractually mandated to pivot to specialized night-time transit routing (between 10:00 PM and 06:00 AM IST). This operational shift shields high-volume carbonated inventory from extended solar thermal stress and mitigates risk of package deformation or internal pressure spikes.
+
+---
+
+2. REGIONAL RISK FACTOR: IMPACT ON FULFILLMENT CAPACITY
+
+The Hyderabad Region is characterized by an inland landlocked climate with low systemic disruption risk, but experiences acute summer demand shocks.
+
+2.1. Extreme Dry Heatwave Demand Surge (April - June): Extended heatwaves trigger sudden, massive shifts in consumer purchasing behavior, exponentially increasing demand for ThumsUp500. While regional roads remain physically clear and unaffected by weather, the extreme volume spike triggers acute regional carrier shortages as multiple beverage and FMCG sectors compete for ventilated freight lines simultaneously.
+
+2.2. Infrastructure Bottlenecks: Outbound logistics can experience short-term delays due to highway construction or seasonal state border transit checks, requiring minor, agile routing alterations to preserve the rapid 2-day delivery standard.
+
+---
+
+3. CONTINGENCY STRATEGY: EMERGENCY PROCUREMENT PROTOCOL
+
+3.1. Critical Safety Stock Threshold Definition
+The safety stock floor for ThumsUp500 at the Hyderabad Hub is set at 8 calendar days. A critical safety alarm triggers when local availability falls under 3 days of projected demand.
+
+3.2. Emergency Procurement Action Rule
+Upon activation of the critical threshold, the following emergency response rule applies:
+
+a. Radial Satellite Sourcing: Procurement is directed to automatically draw inventory from peripheral satellite micro-fulfillment centers located within a 100km radius.
+b. Agile Fleet Deployment: Logistics will shift volume from primary heavy long-haul carriers onto smaller, highly agile transport fleets to expedite direct-to-hub drop-offs, bypassing standard centralized queuing.

@@ -1,0 +1,39 @@
+SUPPLIER AGREEMENT & STANDARD OPERATING PROCEDURE SNIPPET
+
+1. LOGISTICS & DISTRIBUTION CONTRACT
+
+This Logistics & Distribution Contract outlines the performance standards and responsibilities for all contracted suppliers providing SKUs to our Mumbai Distribution Hub. For SKU: Coke500, the primary guidelines are as follows:
+
+a. On-Time Delivery Performance: Suppliers shall ensure 98.5% on-time delivery adherence to the agreed-upon delivery windows, based on a Standard Logistics Lead Time of 2 business days from order placement to hub receipt.
+b. Product Integrity: All deliveries of Coke500 must maintain an optimal temperature range throughout transit to ensure product quality and shelf-life, utilizing appropriate cold chain solutions. Temperature monitoring logs must be available upon request.
+c. Inventory Accuracy: Suppliers are responsible for accurate reconciliation of delivered quantities against purchase orders. Any discrepancies must be reported to the Mumbai Distribution Hub receiving team within 2 hours of delivery.
+d. Documentation: Complete and accurate delivery documentation (e.g., Packing List, Invoice, Proof of Delivery) must accompany each shipment.
+
+**Mumbai Regional Climate Buffer Clause:**
+In instances where the Mumbai Region experiences declared temperature peaks exceeding 35°C for more than 24 hours, or when the Indian Meteorological Department (IMD) issues "Orange" or "Red" alerts for extreme weather events (e.g., heavy monsoon rainfall, cyclones), the standard logistics buffers for Coke500 deliveries to the Mumbai Distribution Hub will automatically increase. Suppliers are required to add an additional 0.5 business days to the standard logistics lead time, either by initiating dispatch earlier or by allocating additional transit time and contingency resources to ensure timely and compliant delivery while mitigating weather-related risks to product integrity. This adjustment will be communicated via our Vendor Management System (VMS) with a minimum 12-hour notice period.
+
+2. REGIONAL RISK FACTOR: MUMBAI FULFILLMENT CAPACITY FOR COKE500
+
+The Mumbai Region's unique climatic profile and market dynamics significantly influence the fulfillment capacity for Coke500, introducing a moderate risk of seasonal disruption.
+
+a. Monsoon Season (June - September): During the annual monsoon, Mumbai experiences heavy rainfall, leading to widespread waterlogging, road closures, and severe traffic congestion. This directly impacts ground transportation, extending typical transit times beyond the standard 2 business days. Fulfillment capacity is altered by:
+    *   **Reduced Vehicle Speed & Accessibility:** Average road speeds can drop by 30-50%, making timely deliveries challenging. Certain low-lying routes may become impassable.
+    *   **Increased Risk of Delays:** High probability of unforeseen delays at choke points and inter-state borders due to adverse weather and administrative checks.
+    *   **Demand Volatility:** While overall demand for cold beverages may slightly dip during peak monsoon, localized surge due to events or specific outlet types can still strain a delayed supply chain.
+
+b. Peak Summer Demand (April - May): The hot and humid summer months witness a significant surge in demand for refreshing beverages like Coke500. This period directly alters fulfillment capacity by:
+    *   **Increased Volume Pressure:** Existing logistics infrastructure and cold chain assets are pushed to their maximum capacity.
+    *   **Elevated Cold Chain Risk:** Sustained high ambient temperatures increase the energy demand on refrigeration units and the risk of temperature excursions during loading, unloading, and last-mile delivery, requiring more stringent monitoring and potentially faster transit to maintain product integrity.
+    *   **Labor Availability:** High temperatures can also impact the efficiency and availability of logistics personnel.
+
+These factors necessitate proactive planning and flexible operational adjustments to maintain service levels and product quality for Coke500 in the Mumbai Region.
+
+3. CONTINGENCY STRATEGY: EMERGENCY PROCUREMENT ACTIONS
+
+Should the safety stock for SKU: Coke500 at the Mumbai Distribution Hub fall critically below 1.5 days of average sales volume (based on a 7-day rolling average), an "Emergency Procurement Action Plan" will be immediately activated, overriding standard procurement protocols to ensure rapid replenishment.
+
+a. **Trigger Activation:** The Inventory Management System (IMS) will automatically flag critical stock levels and notify the Supply Chain Director and Regional Logistics Manager.
+b. **Tier-1 Expedited Order:** An immediate expedited order will be placed with the primary supplier, demanding a 1-business-day lead time for partial or full replenishment, with all associated premium logistics costs (e.g., dedicated express transport, overtime charges) being borne by the company.
+c. **Tier-2 Secondary Sourcing:** Simultaneously, pre-approved secondary suppliers with a proven track record of rapid response will be engaged for immediate supply. Orders will be placed for urgent delivery within 24-36 hours, utilizing premium freight if necessary.
+d. **Cross-Hub Allocation:** The regional supply chain team will assess available stock in adjacent distribution hubs (e.g., Pune, Nashik) for immediate transfer to Mumbai, prioritizing dedicated vehicle movement.
+e. **Daily Status Review:** A daily emergency stock review meeting will be convened until safety stock levels are restored to a minimum of 3 days of average sales volume, with actions and progress reported to the Executive Leadership Team.

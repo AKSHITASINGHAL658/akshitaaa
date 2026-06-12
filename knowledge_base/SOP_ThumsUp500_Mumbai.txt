@@ -1,0 +1,39 @@
+Standard Operating Procedure (SOP) & Supplier Agreement Snippet
+
+Product SKU: ThumsUp500
+Distribution Hub: Mumbai Region
+Standard Logistics Lead Time: 5 business days
+Regional Environmental Vulnerability: High risk of seasonal disruption
+
+---
+
+1. LOGISTICS & DISTRIBUTION CONTRACT: PRIMARY SUPPLIER GUIDELINES
+
+1.1. Service Level Agreement (SLA) for Distribution
+The Supplier ("Logistics Partner") shall adhere strictly to a standard logistics lead time of 5 business days for all shipments of ThumsUp500 into the Mumbai Region Distribution Hub. Deliveries must be coordinated closely with urban municipal freight entry restrictions and port operating hours. The Logistics Partner is responsible for end-to-end payload security and moisture insulation from dispatch to terminal receipt.
+
+1.2. Regional Environmental Response Mandate
+In instances where official municipal agencies or the IMD issue heavy rainfall warnings (Red/Orange Alerts) or severe high-tide flooding forecasts for the Mumbai metropolitan area, the Logistics Partner is contractually authorized and obligated to execute a mandatory 72-hour logistics buffer expansion. This expansion is designed to accommodate severe port gridlock, terminal storage delays, and rail yard flooding bottlenecks.
+
+---
+
+2. REGIONAL RISK FACTOR: IMPACT ON FULFILLMENT CAPACITY
+
+The Mumbai Region features high-density urban bottlenecks layered with aggressive seasonal weather patterns that alter fulfillment capacity for ThumsUp500.
+
+2.1. Southwest Monsoon Disruptions (June - September): Intense, continuous rainfall regularly triggers extensive flash flooding across major transit arteries, rail corridors, and low-lying warehouse districts. These systemic delays block heavy freight vehicles from entering city limits, turning minor logistics delays into multi-day terminal logjams.
+
+2.2. High-Volume Promotional Overlap: Mumbai's vast market scale means promotional campaigns generate massive volume requirements. When these marketing pushes overlap with monsoon bottlenecks, regional fulfillment capacity is severely compromised, causing high back-order volumes if incoming port or rail shipments are stalled.
+
+---
+
+3. CONTINGENCY STRATEGY: EMERGENCY PROCUREMENT PROTOCOL
+
+3.1. Critical Safety Stock Threshold Definition
+The standard safety stock for ThumsUp500 at the Mumbai Hub is maintained at 12 calendar days. A critical safety stock breach is declared when inventory levels dip below 4 days of projected market demand.
+
+3.2. Emergency Procurement Action Rule
+Upon critical safety stock activation, the following protocols must be deployed immediately:
+
+a. Multi-Modal Split Routing: The procurement engine will automatically split replenishment batches, routing 50% of the volume through alternative secondary express road networks to ensure continuous market presence while primary rail or container lines remain stalled.
+b. Micro-Hub Trapping: Inventory will be pulled from smaller satellite fulfillment sites outside the primary flood zones to service immediate high-priority urban accounts.

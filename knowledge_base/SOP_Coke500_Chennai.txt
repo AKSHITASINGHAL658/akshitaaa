@@ -1,0 +1,64 @@
+STANDARD OPERATING PROCEDURE & SUPPLIER AGREEMENT ADDENDUM
+
+Supply Chain Target: Coke500, Chennai Regional Distribution Hub
+
+1. LOGISTICS & DISTRIBUTION CONTRACT
+
+This section outlines the primary guidelines for suppliers contracted to deliver Product SKU Coke500 to the Chennai Regional Distribution Hub (RDH) and specifies conditions for logistics buffer adjustments.
+
+Supplier Guidelines:
+The primary supplier(s) for SKU Coke500 are responsible for ensuring consistent, timely, and quality-controlled delivery to the Chennai RDH.
+a.  Product Specification: All deliveries must adhere strictly to the product specifications for Coke500, including packaging integrity and expiration dating.
+b.  Destination: All shipments are to be delivered to the designated Chennai Regional Distribution Hub, [Insert Full Hub Address/Geofence Coordinates].
+c.  Standard Logistics Lead Time: The standard lead time from order placement to delivery at the Chennai RDH is four (4) business days. This includes order processing, dispatch, and transit.
+d.  Delivery Window: Standard deliveries are accepted Monday to Saturday, between 09:00 and 17:00 IST. Deliveries outside this window require prior authorization from the Chennai RDH management team.
+e.  Temperature Control: While Coke500 is a stable product, suppliers must ensure that transit conditions minimize prolonged exposure to direct sunlight or extreme heat to maintain optimal product quality and consumer experience. Deliveries must arrive at ambient temperatures suitable for beverage storage.
+f.  Documentation: Each delivery must be accompanied by a comprehensive delivery manifest, Bill of Lading (BOL), and Proof of Delivery (POD) to be signed by authorized Chennai RDH personnel upon successful receipt.
+g.  Quality Assurance: Upon receipt, a random sample inspection will be conducted to verify product integrity, quantity, and packaging condition. Any discrepancies or damages will be documented and communicated to the supplier within 24 hours.
+
+Logistics Buffer Adjustment for Environmental Vulnerability:
+In anticipation of or during periods of elevated regional environmental vulnerability, the supplier is obligated to implement proactive logistics buffer increases.
+a.  Trigger Conditions: This clause is activated when:
+    i.  The India Meteorological Department (IMD) or relevant local authorities issue an 'Orange' or 'Red' alert for extreme heatwaves in the Chennai region, indicating temperatures forecasted or sustained above 38°C for a continuous period exceeding 48 hours.
+    ii.  The IMD issues a 'Heavy to Very Heavy Rainfall' alert or a 'Cyclone Warning' for coastal Tamil Nadu, impacting the Chennai region, signaling potential for widespread flooding, road closures, or port disruptions.
+b.  Required Action: Upon activation of the trigger conditions, suppliers must immediately increase their logistics buffer by extending their committed lead time by an additional one (1) to two (2) business days, communicated proactively to the Chennai RDH procurement team. This buffer is to account for potential transit delays, reduced vehicle speeds, limited operational hours, or resource availability challenges. The supplier is also expected to pre-position additional safety stock at their nearest holding facility to mitigate the impact of unforeseen disruptions on the Chennai supply line.
+
+2. REGIONAL RISK FACTOR
+
+The Chennai region, despite its 'Low risk of seasonal disruption' classification for general logistics, presents specific climatic and demand-driven challenges that can significantly alter the fulfillment capacity for Coke500.
+
+Climate Profile and Local Disruptions Impact:
+a.  Peak Summer Demands (April - June): Chennai experiences extremely hot and humid summers. While the environmental vulnerability for *logistics disruption* is low, this period sees a substantial surge in demand for refreshing beverages like Coke500. This increased demand places considerable strain on existing fulfillment capacity, often leading to:
+    i.  Rapid depletion of safety stock if replenishment schedules are not adequately adjusted.
+    ii.  Overburdening of last-mile delivery fleets, potentially extending local delivery times from the RDH to retail points.
+    iii. Increased risk of vehicle breakdowns due to heat stress on engines and refrigeration units (even for ambient products, vehicle efficiency is impacted).
+    iv. Strain on labor resources (drivers, warehouse staff) due to heat conditions.
+b.  Northeast Monsoon Season (October - December): Chennai receives significant rainfall during the Northeast Monsoon. While not typically leading to widespread, prolonged regional logistics paralysis, localized disruptions are common:
+    i.  Urban Flooding: Heavy rains can cause localized street flooding, rendering specific routes impassable for hours or days, directly impacting inbound logistics to the RDH and outbound distribution from it.
+    ii.  Traffic Congestion: Rain exacerbates Chennai's already dense traffic, increasing transit times and delaying scheduled deliveries.
+    iii. Port Delays: If Coke500 components or finished goods arrive via sea, heavy rains or cyclonic activity can lead to port closures or significant berthing delays, impacting primary supply lines.
+c.  Infrastructure Stress: Both extreme heat and heavy rainfall can stress transportation infrastructure, including roads, bridges, and local power grids, leading to unpredictable delays and operational challenges.
+
+Alteration of Fulfillment Capacity:
+These regional factors collectively reduce the effective fulfillment capacity for Coke500 by:
+a.  Extending standard lead times beyond the 4 business days due to transit delays or increased demand processing times.
+b.  Reducing the number of daily delivery slots or effective delivery throughput from the RDH.
+c.  Increasing the risk of stockouts at the RDH and downstream retail points if supply chain planning does not adequately account for these predictable demand surges and localized transit challenges.
+
+3. CONTINGENCY STRATEGY
+
+This section defines the emergency procurement actions to be initiated if the safety stock for Coke500 at the Chennai Regional Distribution Hub drops to a critically low level.
+
+Critical Safety Stock Threshold:
+Safety stock for Coke500 at the Chennai RDH is considered critically low when it falls below 50% of its defined target level OR when the available stock can cover less than three (3) days of average daily demand, whichever threshold is met first. The system will automatically trigger an alert to the Supply Chain Management (SCM) team and relevant stakeholders.
+
+Emergency Procurement Actions:
+Upon activation of the critical safety stock threshold, the following actions will be initiated immediately:
+
+a.  Automated Alert & Notification: An automated alert will be generated and dispatched to the Head of Supply Chain, Regional Logistics Manager, Procurement Lead, and the Chennai RDH Manager.
+b.  Prioritized Expedited Order (Primary Supplier): The Procurement Lead will immediately place an expedited order with the primary supplier(s) for Coke500. This order will be flagged for priority processing, dedicated transport, and potentially premium freight services (e.g., direct truckload) to ensure the fastest possible replenishment, overriding standard lead times.
+c.  Secondary Supplier Engagement: Simultaneously, the Procurement Lead will evaluate and activate pre-approved secondary or backup suppliers for Coke500, if available and pre-qualified. Orders will be placed with these suppliers to diversify the replenishment source and accelerate stock recovery.
+d.  Inter-Hub Transfer Assessment: The Regional Logistics Manager will immediately assess the feasibility and cost-effectiveness of transferring existing Coke500 stock from neighboring regional distribution hubs (e.g., Bengaluru, Hyderabad) to the Chennai RDH. If viable, dedicated and expedited transport will be arranged for this transfer.
+e.  Internal Communication & Sales Advisory: The Chennai RDH Manager will issue an internal communication to the sales and distribution teams, informing them of the critical stock situation and potential temporary service level adjustments. This enables proactive communication with key customers.
+f.  Root Cause Analysis: The Supply Chain Management team will initiate an immediate root cause analysis (RCA) to understand why the safety stock dropped critically. This includes reviewing demand forecasts, replenishment cycles, supplier performance, and any unforeseen operational disruptions. Corrective actions will be developed and implemented to prevent recurrence.
+g.  Daily Monitoring: The Chennai RDH Manager will implement daily monitoring of Coke500 stock levels until the safety stock is restored above the critical threshold and stabilized.

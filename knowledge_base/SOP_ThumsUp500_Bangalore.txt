@@ -1,0 +1,40 @@
+Standard Operating Procedure (SOP) & Supplier Agreement Snippet
+
+Product SKU: ThumsUp500
+Distribution Hub: Bangalore Region
+Standard Logistics Lead Time: 3 business days
+Regional Environmental Vulnerability: Moderate risk of seasonal disruption
+
+---
+
+1. LOGISTICS & DISTRIBUTION CONTRACT: PRIMARY SUPPLIER GUIDELINES
+
+1.1. Service Level Agreement (SLA) for Distribution
+The Supplier ("Logistics Partner") shall adhere strictly to a standard logistics lead time of 3 business days for all shipments of ThumsUp500 into the Bangalore Region Distribution Hub from designated manufacturing or primary warehousing facilities. Deliveries must be scheduled and executed between 08:00 AM and 06:00 PM IST on business days, ensuring product integrity and carbonation stability requirements are met throughout transit. The Logistics Partner is responsible for maintaining appropriate temperature control (as specified in Appendix A: Product Handling Guidelines) from dispatch to receipt at the Bangalore Hub.
+
+1.2. Regional Environmental Response Mandate
+In instances where the Indian Meteorological Department (IMD) or equivalent official agencies issue advisories for Bangalore Region forecasting or reporting temperature peaks exceeding 38°C, or extreme weather events (e.g., heavy pre-monsoon rainfall leading to localized urban waterlogging, severe thunderstorms, or high winds), the Logistics Partner is contractually obligated to implement increased logistics buffers. This shall include, but not be limited to, extending transit times by an additional 24 hours if necessary, deploying additional temperature-controlled transport units, or utilizing alternative, less-impacted routes. The intent is to safeguard product quality, ensure delivery continuity, and mitigate potential delays attributable to adverse weather conditions. Any deviation from the standard lead time under these conditions must be communicated immediately to the Bangalore Hub Operations Manager.
+
+---
+
+2. REGIONAL RISK FACTOR: IMPACT ON FULFILLMENT CAPACITY
+
+The Bangalore Region presents specific localized vulnerabilities that can subtly alter fulfillment capacity for ThumsUp500.
+
+2.1. Pre-Monsoon & Monsoon Season Impact (June - September): While major systemic regional floods are rare, localized heavy rainfall regularly leads to temporary waterlogging on specific arterial highways and industrial entry zones. This primarily impacts last-mile delivery routes within the Bangalore metropolitan area, potentially increasing transit times by 2-4 hours for individual shipments due to traffic congestion and rerouting. It also slightly elevates the risk of minor vehicular breakdowns.
+
+2.2. Peak Summer Demand (April - May): The predictable surge in demand for strong carbonated beverages like ThumsUp500 during peak summer places significant strain on existing logistics and warehousing infrastructure. This increased volume, coupled with higher ambient temperatures, reduces effective fulfillment capacity by extending loading/unloading times at the hub and straining local carrier availability. It narrows the operational buffer for unexpected events and can challenge maintaining the standard 3-day lead time if not proactively managed.
+
+---
+
+3. CONTINGENCY STRATEGY: EMERGENCY PROCUREMENT PROTOCOL
+
+3.1. Critical Safety Stock Threshold Definition
+The safety stock for ThumsUp500 at the Bangalore Region Distribution Hub is defined as the quantity of product required to cover demand fluctuations and potential supply disruptions for 10 calendar days. A critical safety stock level is reached when the available inventory falls below 3 days of projected demand, or below 30% of the defined safety stock quantity, whichever is lower. This threshold triggers immediate emergency procurement actions.
+
+3.2. Emergency Procurement Action Rule
+Upon activation of the critical safety stock threshold for ThumsUp500, the following actions will be initiated concurrently and with highest priority:
+
+a. Expedited Order Placement: An emergency purchase order (PO) for 150% of the daily average demand will be immediately placed with the primary manufacturing facility or designated emergency supply point carrying an "Expedited Delivery" flag.
+b. Logistics Expediting: The Logistics Partner will be instructed to utilize premium, expedited shipping methods (e.g., dedicated express transport, priority lane processing) for the emergency PO, aiming for a reduced lead time of 1.5 business days. 
+c. Alternative Supplier Engagement: Simultaneously, the secondary approved supplier list for ThumsUp500 will be reviewed. If the primary source cannot guarantee the expedited delivery within the necessary timeframe, an emergency PO will be issued to the most viable secondary supplier.

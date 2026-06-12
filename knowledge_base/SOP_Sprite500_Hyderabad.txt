@@ -1,0 +1,60 @@
+**Standard Operating Procedure and Supplier Agreement Snippet: Sprite500 – Hyderabad Region**
+
+---
+
+**1. LOGISTICS & DISTRIBUTION CONTRACT**
+
+**Supplier Guidelines for Sprite500 – Hyderabad Region**
+
+This section outlines the primary obligations and operational parameters for suppliers engaged in the distribution of Sprite500 to the Hyderabad Region Distribution Hub.
+
+1.1. **Order Fulfillment and Lead Time:** The Supplier shall ensure timely and complete fulfillment of all purchase orders for Sprite500. The standard logistics lead time from order placement to delivery at the Hyderabad Region Distribution Hub is mandated at **2 business days**. Any anticipated deviations from this lead time must be communicated immediately to our Logistics Planning team.
+
+1.2. **Product Integrity:** The Supplier is responsible for maintaining the integrity and quality of Sprite500 throughout the entire transit process. This includes, but is not limited to, appropriate handling, secure packaging, and environmental controls to prevent damage, spoilage, or quality degradation of the product.
+
+1.3. **Documentation Accuracy:** All shipments must be accompanied by accurate and complete documentation, including packing lists, invoices, and any required regulatory compliance certificates. Discrepancies may result in delivery refusal or processing delays.
+
+1.4. **Delivery Performance:** The Supplier's On-Time In-Full (OTIF) delivery performance will be rigorously monitored. Consistent failure to meet agreed-upon delivery schedules or fill rates will trigger performance review protocols.
+
+1.5. **Environmental Vulnerability Buffer Activation:** In anticipation or event of heightened environmental vulnerability in the Hyderabad Region, specific logistics buffers shall be activated:
+    *   **Temperature Peaks:** If ambient temperatures in Hyderabad are forecast or registered above 40°C (104°F) for more than 24 hours, or if sustained heatwaves are predicted, the Supplier shall proactively enhance protective measures. This includes prioritizing refrigerated or temperature-controlled transport, increasing transit monitoring frequency, and potentially pre-positioning safety stock at an intermediate, climate-controlled facility closer to the hub, if agreed upon in advance.
+    *   **Extreme Weather Events:** In the event of official meteorological warnings for heavy monsoon rainfall, severe thunderstorms, or other weather phenomena deemed "extreme" by regional authorities which are likely to impede road networks or cause significant transit delays, the Supplier is required to increase logistics buffers. This may involve extending estimated delivery windows by an additional 12-24 hours for planning, mobilizing alternative shorter-route vehicles, or initiating earlier dispatches to avoid peak disruption periods, with immediate notification to our Logistics Operations Centre. The primary objective is to mitigate potential delivery delays and maintain the integrity of the supply chain under challenging conditions.
+
+---
+
+**2. REGIONAL RISK FACTOR**
+
+**Impact of Regional Climate on Sprite500 Fulfillment in Hyderabad**
+
+While the Hyderabad Region typically experiences a low general risk of seasonal disruption, specific climatic events and demand patterns significantly alter the fulfillment capacity for Sprite500.
+
+2.1. **Peak Summer Demand Surges:** Hyderabad experiences prolonged and intense summer periods. During these months (typically April to June), the demand for refreshing beverages like Sprite500 escalates dramatically. This surge in consumption can place substantial strain on standard fulfillment capacities, potentially leading to rapid depletion of in-hub safety stock and increased pressure on inbound logistics to meet replenishment cycles within the 2-business day lead time. Suppliers must anticipate these seasonal demand peaks and scale their transport and inventory allocation accordingly.
+
+2.2. **Monsoon-Related Logistics Challenges:** The monsoon season (typically June to October) in Hyderabad, while generally manageable, can bring periods of heavy, localized rainfall. Such extreme weather events, as distinct from general seasonal shifts, pose specific challenges:
+    *   **Road Network Disruptions:** Heavy rains can lead to waterlogging, flash floods, and increased traffic congestion, particularly on arterial routes leading to and within the Hyderabad Metropolitan Area. These conditions directly impact vehicle transit times, potentially causing delays beyond the standard 2-business day lead time for inbound shipments and affecting last-mile distribution from the hub.
+    *   **Loading/Unloading Delays:** Inclement weather can slow down or temporarily halt loading and unloading operations at both the origin dispatch point and the Hyderabad Distribution Hub, affecting processing efficiency.
+    *   **Product Protection:** While in transit or during brief outdoor exposure at delivery points, Sprite500 must be protected from direct water exposure to prevent packaging degradation.
+
+2.3. **Temperature Sensitivity of Product:** Sprite500, a carbonated beverage, is sensitive to extreme temperatures. Prolonged exposure to high heat (as experienced in summer or during transit in non-temperature-controlled vehicles) can compromise product quality, accelerate shelf-life degradation, and in extreme cases, affect carbonation levels or packaging integrity. This necessitates stringent adherence to transport and storage temperature guidelines to ensure product quality upon delivery to consumers.
+
+---
+
+**3. CONTINGENCY STRATEGY**
+
+**Emergency Procurement Actions for Critical Stock Depletion**
+
+In the event that safety stock levels for Sprite500 at the Hyderabad Region Distribution Hub drop to a critically low threshold, as defined by our Inventory Management Policy (e.g., less than 3 days of forward cover or below minimum reorder point), the following emergency procurement actions will be immediately initiated:
+
+3.1. **Rapid Notification and Escalation:** The Inventory Manager will issue an immediate "Critical Stock Alert" to the Procurement Director, Logistics Operations Manager, and the primary Sprite500 Supplier Account Manager.
+
+3.2. **Expedited Primary Supplier Order:** An emergency purchase order will be placed with the primary supplier, requesting an expedited dispatch of Sprite500. This order will be flagged as "Priority 1 – Critical Replenishment," demanding the fastest possible lead time and dedicated transport, potentially incurring premium freight charges. The supplier is contractually obliged to prioritize such emergency orders.
+
+3.3. **Activation of Secondary/Backup Supplier Protocol:** Concurrently, the Procurement team will assess the feasibility of placing a supplemental emergency order with pre-vetted secondary or regional backup suppliers (if applicable and contractually enabled for Sprite500). This option is primarily considered when the primary supplier cannot meet the urgent replenishment timeline or if the stock deficit is exceptionally severe. Any cost variance associated with secondary supplier procurement must be approved by the Procurement Director.
+
+3.4. **Alternative Transport Mode Analysis:** The Logistics Operations Manager will evaluate the viability and cost-effectiveness of utilizing alternative, faster transportation modes (e.g., dedicated express trucks over consolidated freight, or in extreme, rare cases, limited air freight for a critical subset of the order if justified by supply chain disruption severity and sales impact) to accelerate inbound delivery to the Hyderabad Hub.
+
+3.5. **Cross-Hub Transfer (Internal):** An assessment will be made for the possibility of an immediate internal transfer of Sprite500 from a proximate, well-stocked distribution hub within our network, utilizing dedicated internal transport resources, to provide immediate relief while external orders are en route.
+
+3.6. **Communication and Allocation Priority:** All sales and customer service teams will be informed of the critical stock situation. If necessary, a temporary allocation policy for available stock will be implemented to prioritize high-demand channels or key customers, minimizing broader impact.
+
+All emergency actions are subject to the approval of the Procurement Director and Logistics Operations Manager, with a clear focus on restoring optimal stock levels while managing cost implications responsibly.
